@@ -9,4 +9,5 @@
 | 4 | [219158D.  Difference](https://codeforces.com/gym/219158/problem/D) | unrated |  | [cpp](unrated/219158D_Difference/solution.cpp) |
 | 5 | [219158E. Area of a Circle](https://codeforces.com/gym/219158/problem/E) | unrated |  | [cpp](unrated/219158E_Area_of_a_Circle/solution.cpp) |
 | 6 | [219158F. Digits Summation](https://codeforces.com/gym/219158/problem/F) | unrated |  | [cpp](unrated/219158F_Digits_Summation/solution.cpp) |
+| 7 | [219158G. Summation from 1 to N](https://codeforces.com/group/MWSDmqGsZm/contest/219158/problem/G) | unrated |  | [cpp](unrated/219158G_Summation_from_1_to_N/solution.cpp) |
 <!-- cf-push:end -->
