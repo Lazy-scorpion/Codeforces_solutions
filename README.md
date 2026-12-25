@@ -1,7 +1,7 @@
 # Codeforces_solutions
 
 <!-- cf-push:start -->
-**9 solved** · unrated: 9
+**10 solved** · unrated: 10
 
 | # | Problem | Rating | Tags | Solution |
 |---|---------|--------|------|----------|
@@ -14,4 +14,5 @@
 | 7 | [219158G. Summation from 1 to N](https://codeforces.com/group/MWSDmqGsZm/contest/219158/problem/G) | unrated |  | [cpp](unrated/219158G_Summation_from_1_to_N/solution.cpp) |
 | 8 | [219158H. Two numbers](https://codeforces.com/group/MWSDmqGsZm/contest/219158/problem/H) | unrated |  | [cpp](unrated/219158H_Two_numbers/solution.cpp) |
 | 9 | [219158I. Welcome for you with Conditions](https://codeforces.com/group/MWSDmqGsZm/contest/219158/problem/I) | unrated |  | [cpp](unrated/219158I_Welcome_for_you_with_Conditions/solution.cpp) |
+| 10 | [219158J. Multiples](https://codeforces.com/group/MWSDmqGsZm/contest/219158/problem/J) | unrated |  | [cpp](unrated/219158J_Multiples/solution.cpp) |
 <!-- cf-push:end -->
