@@ -1,7 +1,7 @@
 # Codeforces_solutions
 
 <!-- cf-push:start -->
-**10 solved** · unrated: 10
+**11 solved** · unrated: 11
 
 | # | Problem | Rating | Tags | Solution |
 |---|---------|--------|------|----------|
@@ -15,4 +15,5 @@
 | 8 | [219158H. Two numbers](https://codeforces.com/group/MWSDmqGsZm/contest/219158/problem/H) | unrated |  | [cpp](unrated/219158H_Two_numbers/solution.cpp) |
 | 9 | [219158I. Welcome for you with Conditions](https://codeforces.com/group/MWSDmqGsZm/contest/219158/problem/I) | unrated |  | [cpp](unrated/219158I_Welcome_for_you_with_Conditions/solution.cpp) |
 | 10 | [219158J. Multiples](https://codeforces.com/group/MWSDmqGsZm/contest/219158/problem/J) | unrated |  | [cpp](unrated/219158J_Multiples/solution.cpp) |
+| 11 | [219158K. Max and Min](https://codeforces.com/group/MWSDmqGsZm/contest/219158/problem/K) | unrated |  | [cpp](unrated/219158K_Max_and_Min/solution.cpp) |
 <!-- cf-push:end -->
