@@ -1,7 +1,7 @@
 # Codeforces_solutions
 
 <!-- cf-push:start -->
-**8 solved** · unrated: 8
+**9 solved** · unrated: 9
 
 | # | Problem | Rating | Tags | Solution |
 |---|---------|--------|------|----------|
@@ -13,4 +13,5 @@
 | 6 | [219158F. Digits Summation](https://codeforces.com/gym/219158/problem/F) | unrated |  | [cpp](unrated/219158F_Digits_Summation/solution.cpp) |
 | 7 | [219158G. Summation from 1 to N](https://codeforces.com/group/MWSDmqGsZm/contest/219158/problem/G) | unrated |  | [cpp](unrated/219158G_Summation_from_1_to_N/solution.cpp) |
 | 8 | [219158H. Two numbers](https://codeforces.com/group/MWSDmqGsZm/contest/219158/problem/H) | unrated |  | [cpp](unrated/219158H_Two_numbers/solution.cpp) |
+| 9 | [219158I. Welcome for you with Conditions](https://codeforces.com/group/MWSDmqGsZm/contest/219158/problem/I) | unrated |  | [cpp](unrated/219158I_Welcome_for_you_with_Conditions/solution.cpp) |
 <!-- cf-push:end -->
