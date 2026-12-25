@@ -1,7 +1,7 @@
 # Codeforces_solutions
 
 <!-- cf-push:start -->
-**11 solved** · unrated: 11
+**12 solved** · unrated: 12
 
 | # | Problem | Rating | Tags | Solution |
 |---|---------|--------|------|----------|
@@ -16,4 +16,5 @@
 | 9 | [219158I. Welcome for you with Conditions](https://codeforces.com/group/MWSDmqGsZm/contest/219158/problem/I) | unrated |  | [cpp](unrated/219158I_Welcome_for_you_with_Conditions/solution.cpp) |
 | 10 | [219158J. Multiples](https://codeforces.com/group/MWSDmqGsZm/contest/219158/problem/J) | unrated |  | [cpp](unrated/219158J_Multiples/solution.cpp) |
 | 11 | [219158K. Max and Min](https://codeforces.com/group/MWSDmqGsZm/contest/219158/problem/K) | unrated |  | [cpp](unrated/219158K_Max_and_Min/solution.cpp) |
+| 12 | [219158L. The Brothers](https://codeforces.com/group/MWSDmqGsZm/contest/219158/problem/L) | unrated |  | [cpp](unrated/219158L_The_Brothers/solution.cpp) |
 <!-- cf-push:end -->
