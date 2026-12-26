@@ -1,7 +1,7 @@
 # Codeforces_solutions
 
 <!-- cf-push:start -->
-**16 solved** · unrated: 16
+**17 solved** · unrated: 17
 
 | # | Problem | Rating | Tags | Solution |
 |---|---------|--------|------|----------|
@@ -21,4 +21,5 @@
 | 14 | [219158N. Char](https://codeforces.com/group/MWSDmqGsZm/contest/219158/problem/N) | unrated |  | [cpp](unrated/219158N_Char/solution.cpp) |
 | 15 | [219158O. Calculator](https://codeforces.com/group/MWSDmqGsZm/contest/219158/problem/O) | unrated |  | [cpp](unrated/219158O_Calculator/solution.cpp) |
 | 16 | [219158P. First digit !](https://codeforces.com/group/MWSDmqGsZm/contest/219158/problem/P) | unrated |  | [cpp](unrated/219158P_First_digit/solution.cpp) |
+| 17 | [219158Q. Coordinates of a Point](https://codeforces.com/group/MWSDmqGsZm/contest/219158/problem/Q) | unrated |  | [cpp](unrated/219158Q_Coordinates_of_a_Point/solution.cpp) |
 <!-- cf-push:end -->
