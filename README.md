@@ -1,7 +1,7 @@
 # Codeforces_solutions
 
 <!-- cf-push:start -->
-**14 solved** · unrated: 14
+**15 solved** · unrated: 15
 
 | # | Problem | Rating | Tags | Solution |
 |---|---------|--------|------|----------|
@@ -19,4 +19,5 @@
 | 12 | [219158L. The Brothers](https://codeforces.com/group/MWSDmqGsZm/contest/219158/problem/L) | unrated |  | [cpp](unrated/219158L_The_Brothers/solution.cpp) |
 | 13 | [219158M. Capital or Small or Digit](https://codeforces.com/group/MWSDmqGsZm/contest/219158/problem/M) | unrated |  | [cpp](unrated/219158M_Capital_or_Small_or_Digit/solution.cpp) |
 | 14 | [219158N. Char](https://codeforces.com/group/MWSDmqGsZm/contest/219158/problem/N) | unrated |  | [cpp](unrated/219158N_Char/solution.cpp) |
+| 15 | [219158O. Calculator](https://codeforces.com/group/MWSDmqGsZm/contest/219158/problem/O) | unrated |  | [cpp](unrated/219158O_Calculator/solution.cpp) |
 <!-- cf-push:end -->
