@@ -1,17 +1,13 @@
-#include<bits/stdc++.h>
+#include <bits/stdc++.h>
 using namespace std;
 int main(){
     ios::sync_with_stdio(false);
     cin.tie(nullptr);
     double x,y;
-    if(cin >> x>>y){
-        if(x==0 && y==0) cout <<"Origem" <<'\n';
-        else if(x==0 && y!=0) cout <<"Eixo Y" <<'\n';
-        else if(y==0 && x!=0) cout <<"Eixo X" <<'\n';
-        else if(x>0 && y>0) cout <<"Q1"<<'\n';
-        else if(x<0 && y>0) cout <<"Q2"<<'\n';
-        else if(x<0 && y<0) cout <<"Q3"<<'\n';
-        else if(x>0 && y<0) cout <<"Q4"<<'\n';
-    }
-    return 0;
+    if(!(cin>>x>>y)) return 0;
+
+    if(x==0 && y==0) cout <<"Origem\n";
+    else if(x==0) cout<<"Eixo Y\n";
+    else if(y==0) cout<<"Eixo X\n";
+    else cout<<'Q'<<(x>0? (y>0? 1: 4): (y>0? 2: 3))<<'\n';
 }
