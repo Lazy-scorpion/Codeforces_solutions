@@ -1,7 +1,7 @@
 # Codeforces_solutions
 
 <!-- cf-push:start -->
-**26 solved** · unrated: 26
+**27 solved** · unrated: 27
 
 | # | Problem | Rating | Tags | Solution |
 |---|---------|--------|------|----------|
@@ -31,4 +31,5 @@
 | 24 | [219158X. Two intervals](https://codeforces.com/group/MWSDmqGsZm/contest/219158/problem/X) | unrated |  | [cpp](unrated/219158X_Two_intervals/solution.cpp) |
 | 25 | [219158Y. The last 2 digits](https://codeforces.com/group/MWSDmqGsZm/contest/219158/problem/Y) | unrated |  | [cpp](unrated/219158Y_The_last_2_digits/solution.cpp) |
 | 26 | [219158Z. Hard Compare](https://codeforces.com/group/MWSDmqGsZm/contest/219158/problem/Z) | unrated |  | [cpp](unrated/219158Z_Hard_Compare/solution.cpp) |
+| 27 | [326175A. Winter Sale](https://codeforces.com/group/MWSDmqGsZm/contest/326175/problem/A) | unrated |  | [cpp](unrated/326175A_Winter_Sale/solution.cpp) |
 <!-- cf-push:end -->
