@@ -1,7 +1,7 @@
 # Codeforces_solutions
 
 <!-- cf-push:start -->
-**24 solved** · unrated: 24
+**25 solved** · unrated: 25
 
 | # | Problem | Rating | Tags | Solution |
 |---|---------|--------|------|----------|
@@ -29,4 +29,5 @@
 | 22 | [219158V. Comparison](https://codeforces.com/group/MWSDmqGsZm/contest/219158/problem/V) | unrated |  | [cpp](unrated/219158V_Comparison/solution.cpp) |
 | 23 | [219158W. Mathematical Expression](https://codeforces.com/group/MWSDmqGsZm/contest/219158/problem/W) | unrated |  | [cpp](unrated/219158W_Mathematical_Expression/solution.cpp) |
 | 24 | [219158X. Two intervals](https://codeforces.com/group/MWSDmqGsZm/contest/219158/problem/X) | unrated |  | [cpp](unrated/219158X_Two_intervals/solution.cpp) |
+| 25 | [219158Y. The last 2 digits](https://codeforces.com/group/MWSDmqGsZm/contest/219158/problem/Y) | unrated |  | [cpp](unrated/219158Y_The_last_2_digits/solution.cpp) |
 <!-- cf-push:end -->
