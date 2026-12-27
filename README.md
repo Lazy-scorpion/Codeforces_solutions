@@ -1,7 +1,7 @@
 # Codeforces_solutions
 
 <!-- cf-push:start -->
-**28 solved** · unrated: 28
+**29 solved** · unrated: 29
 
 | # | Problem | Rating | Tags | Solution |
 |---|---------|--------|------|----------|
@@ -33,4 +33,5 @@
 | 26 | [219158Z. Hard Compare](https://codeforces.com/group/MWSDmqGsZm/contest/219158/problem/Z) | unrated |  | [cpp](unrated/219158Z_Hard_Compare/solution.cpp) |
 | 27 | [326175A. Winter Sale](https://codeforces.com/group/MWSDmqGsZm/contest/326175/problem/A) | unrated |  | [cpp](unrated/326175A_Winter_Sale/solution.cpp) |
 | 28 | [326175B. Memo and Momo](https://codeforces.com/group/MWSDmqGsZm/contest/326175/problem/B) | unrated |  | [cpp](unrated/326175B_Memo_and_Momo/solution.cpp) |
+| 29 | [326175C. Next Alphabet](https://codeforces.com/group/MWSDmqGsZm/contest/326175/problem/C) | unrated |  | [cpp](unrated/326175C_Next_Alphabet/solution.cpp) |
 <!-- cf-push:end -->
