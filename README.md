@@ -1,7 +1,7 @@
 # Codeforces_solutions
 
 <!-- cf-push:start -->
-**17 solved** · unrated: 17
+**18 solved** · unrated: 18
 
 | # | Problem | Rating | Tags | Solution |
 |---|---------|--------|------|----------|
@@ -22,4 +22,5 @@
 | 15 | [219158O. Calculator](https://codeforces.com/group/MWSDmqGsZm/contest/219158/problem/O) | unrated |  | [cpp](unrated/219158O_Calculator/solution.cpp) |
 | 16 | [219158P. First digit !](https://codeforces.com/group/MWSDmqGsZm/contest/219158/problem/P) | unrated |  | [cpp](unrated/219158P_First_digit/solution.cpp) |
 | 17 | [219158Q. Coordinates of a Point](https://codeforces.com/group/MWSDmqGsZm/contest/219158/problem/Q) | unrated |  | [cpp](unrated/219158Q_Coordinates_of_a_Point/solution.cpp) |
+| 18 | [219158R. Age in Days](https://codeforces.com/group/MWSDmqGsZm/contest/219158/problem/R) | unrated |  | [cpp](unrated/219158R_Age_in_Days/solution.cpp) |
 <!-- cf-push:end -->
