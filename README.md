@@ -1,7 +1,7 @@
 # Codeforces_solutions
 
 <!-- cf-push:start -->
-**21 solved** · unrated: 21
+**22 solved** · unrated: 22
 
 | # | Problem | Rating | Tags | Solution |
 |---|---------|--------|------|----------|
@@ -26,4 +26,5 @@
 | 19 | [219158S. Interval](https://codeforces.com/group/MWSDmqGsZm/contest/219158/problem/S) | unrated |  | [cpp](unrated/219158S_Interval/solution.cpp) |
 | 20 | [219158T. Sort Numbers](https://codeforces.com/group/MWSDmqGsZm/contest/219158/problem/T) | unrated |  | [cpp](unrated/219158T_Sort_Numbers/solution.cpp) |
 | 21 | [219158U. Float or int](https://codeforces.com/group/MWSDmqGsZm/contest/219158/problem/U) | unrated |  | [cpp](unrated/219158U_Float_or_int/solution.cpp) |
+| 22 | [219158V. Comparison](https://codeforces.com/group/MWSDmqGsZm/contest/219158/problem/V) | unrated |  | [cpp](unrated/219158V_Comparison/solution.cpp) |
 <!-- cf-push:end -->
