@@ -1,7 +1,7 @@
 # Codeforces_solutions
 
 <!-- cf-push:start -->
-**27 solved** · unrated: 27
+**28 solved** · unrated: 28
 
 | # | Problem | Rating | Tags | Solution |
 |---|---------|--------|------|----------|
@@ -32,4 +32,5 @@
 | 25 | [219158Y. The last 2 digits](https://codeforces.com/group/MWSDmqGsZm/contest/219158/problem/Y) | unrated |  | [cpp](unrated/219158Y_The_last_2_digits/solution.cpp) |
 | 26 | [219158Z. Hard Compare](https://codeforces.com/group/MWSDmqGsZm/contest/219158/problem/Z) | unrated |  | [cpp](unrated/219158Z_Hard_Compare/solution.cpp) |
 | 27 | [326175A. Winter Sale](https://codeforces.com/group/MWSDmqGsZm/contest/326175/problem/A) | unrated |  | [cpp](unrated/326175A_Winter_Sale/solution.cpp) |
+| 28 | [326175B. Memo and Momo](https://codeforces.com/group/MWSDmqGsZm/contest/326175/problem/B) | unrated |  | [cpp](unrated/326175B_Memo_and_Momo/solution.cpp) |
 <!-- cf-push:end -->
