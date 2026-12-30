@@ -1,7 +1,7 @@
 # Codeforces_solutions
 
 <!-- cf-push:start -->
-**29 solved** · unrated: 29
+**30 solved** · 800: 1 · unrated: 29
 
 | # | Problem | Rating | Tags | Solution |
 |---|---------|--------|------|----------|
@@ -34,4 +34,5 @@
 | 27 | [326175A. Winter Sale](https://codeforces.com/group/MWSDmqGsZm/contest/326175/problem/A) | unrated |  | [cpp](unrated/326175A_Winter_Sale/solution.cpp) |
 | 28 | [326175B. Memo and Momo](https://codeforces.com/group/MWSDmqGsZm/contest/326175/problem/B) | unrated |  | [cpp](unrated/326175B_Memo_and_Momo/solution.cpp) |
 | 29 | [326175C. Next Alphabet](https://codeforces.com/group/MWSDmqGsZm/contest/326175/problem/C) | unrated |  | [cpp](unrated/326175C_Next_Alphabet/solution.cpp) |
+| 30 | [2301A. Deletion Game](https://codeforces.com/contest/2301/problem/A) | 800 | brute force, greedy, sortings | [cpp](800/2301A_Deletion_Game/solution.cpp) |
 <!-- cf-push:end -->
