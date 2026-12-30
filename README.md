@@ -1,7 +1,7 @@
 # Codeforces_solutions
 
 <!-- cf-push:start -->
-**31 solved** · 800: 2 · unrated: 29
+**32 solved** · 800: 2 · 1300: 1 · unrated: 29
 
 | # | Problem | Rating | Tags | Solution |
 |---|---------|--------|------|----------|
@@ -36,4 +36,5 @@
 | 29 | [326175C. Next Alphabet](https://codeforces.com/group/MWSDmqGsZm/contest/326175/problem/C) | unrated |  | [cpp](unrated/326175C_Next_Alphabet/solution.cpp) |
 | 30 | [2301A. Deletion Game](https://codeforces.com/contest/2301/problem/A) | 800 | brute force, greedy, sortings | [cpp](800/2301A_Deletion_Game/solution.cpp) |
 | 31 | [2301B. Eating Contest](https://codeforces.com/contest/2301/problem/B) | 800 | games | [cpp](800/2301B_Eating_Contest/solution.cpp) |
+| 32 | [2301C. Learning Bitwise Operations](https://codeforces.com/contest/2301/problem/C) | 1300 | binary search, bitmasks, divide and conquer | [cpp](1300/2301C_Learning_Bitwise_Operations/solution.cpp) |
 <!-- cf-push:end -->
