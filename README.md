@@ -1,7 +1,7 @@
 # Codeforces_solutions
 
 <!-- cf-push:start -->
-**34 solved** · 800: 2 · 1200: 1 · 1300: 1 · 1600: 1 · unrated: 29
+**35 solved** · 800: 2 · 1200: 1 · 1300: 1 · 1600: 1 · 2200: 1 · unrated: 29
 
 | # | Problem | Rating | Tags | Solution |
 |---|---------|--------|------|----------|
@@ -39,4 +39,5 @@
 | 32 | [2301C. Learning Bitwise Operations](https://codeforces.com/contest/2301/problem/C) | 1300 | binary search, bitmasks, divide and conquer | [cpp](1300/2301C_Learning_Bitwise_Operations/solution.cpp) |
 | 33 | [2301D. Blackboards](https://codeforces.com/contest/2301/problem/D) | 1200 | brute force, math, sortings | [cpp](1200/2301D_Blackboards/solution.cpp) |
 | 34 | [2301E. Mooclear War](https://codeforces.com/contest/2301/problem/E) | 1600 | graphs, shortest paths | [cpp](1600/2301E_Mooclear_War/solution.cpp) |
+| 35 | [2301F. Prefix Pandemonium](https://codeforces.com/contest/2301/problem/F) | 2200 | combinatorics, dp, math | [cpp](2200/2301F_Prefix_Pandemonium/solution.cpp) |
 <!-- cf-push:end -->
