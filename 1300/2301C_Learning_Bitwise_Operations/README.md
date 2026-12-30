@@ -1,0 +1,79 @@
+# 2301C. Learning Bitwise Operations
+
+- **Link:** [https://codeforces.com/contest/2301/problem/C](https://codeforces.com/contest/2301/problem/C)
+- **Rating:** 1300
+- **Tags:** binary search, bitmasks, divide and conquer
+- **Language:** C++23 (GCC 14-64, msys2)
+
+## Problem
+
+- Time limit: 3 seconds
+- Memory limit: 256 megabytes
+
+*Eric's computer science teacher gives him a list of integers and asks him to choose several of them and calculate their bitwise OR. But Eric is clumsy and doesn't pay attention during class, so he calculates their bitwise AND instead. His teacher gets mad and decides to penalize Eric based on how far off his answer is. You wonder — what is the smallest penalty Eric can receive?*
+
+The *penalty* of a sequence $`b`$ of $`m`$ non-negative integers is the bitwise OR of its elements minus their bitwise AND. Formally, the *penalty* of $`b`$ is $`(b_1 \mathbin{|} b_2 \mathbin{|} \cdots \mathbin{|} b_m) - (b_1 \mathbin{\&} b_2 \mathbin{\&} \cdots \mathbin{\&} b_m)`$.$`^{\text{∗}}`$
+
+Eric is given an array $`a`$ of $`n`$ non-negative integers and an integer $`k`$. Find the minimum possible *penalty* of a subsequence$`^{\text{†}}`$ of $`a`$ of length exactly $`k`$.
+
+$`^{\text{∗}}`$$`|`$ denotes the [bitwise OR operation](https://en.wikipedia.org/wiki/Bitwise_operation#OR). $`\&`$ denotes the [bitwise AND operation](https://en.wikipedia.org/wiki/Bitwise_operation#AND).
+
+$`^{\text{†}}`$A sequence $`c`$ is a subsequence of a sequence $`d`$ if $`c`$ can be obtained from $`d`$ by the deletion of several (possibly, zero or all) elements from arbitrary positions.
+
+### Input
+
+Each test contains multiple test cases. The first line contains the number of test cases $`t`$ ($`1 \le t \le 10^4`$). The description of the test cases follows.
+
+The first line of each test case contains two integers $`n`$ and $`k`$ ($`2 \le k \le n \le 2 \cdot 10^5`$) — the length of the array and the required length of the subsequence, respectively.
+
+The second line of each test case contains $`n`$ integers $`a_1, a_2, \ldots, a_n`$ ($`0 \le a_i  \lt  2^{20}`$) — the elements of the array $`a`$.
+
+It is guaranteed that the sum of $`n`$ over all test cases does not exceed $`2 \cdot 10^5`$.
+
+### Output
+
+For each test case, output a single integer — the minimum possible *penalty* of a subsequence of $`a`$ of length exactly $`k`$.
+
+### Examples
+
+**Input**
+
+```
+6
+2 2
+3 5
+5 3
+10 4 10 2 10
+4 2
+1 6 2 5
+6 2
+4 6 8 10 11 13
+6 4
+0 8 12 14 14 11
+2 2
+0 0
+```
+
+**Output**
+
+```
+6
+0
+3
+1
+6
+0
+```
+
+### Note
+
+In the first test case, the only subsequence of length $`2`$ is $`[3, 5]`$. Its *penalty* is $`(3 \mathbin{|} 5) - (3 \mathbin{\&} 5) = 7 - 1 = 6`$, so the answer is $`6`$.
+
+In the second test case, one optimal subsequence is $`[10, 10, 10]`$. Its *penalty* is $`10 - 10 = 0`$, so the answer is $`0`$.
+
+In the third test case, one optimal subsequence is $`[6, 5]`$. Its *penalty* is $`(6 \mathbin{|} 5) - (6 \mathbin{\&} 5) = 7 - 4 = 3`$. It can be shown that no subsequence of length $`2`$ has a smaller *penalty*.
+
+## Complexity
+
+- **Time:** `O( )`
+- **Space:** `O( )`
