@@ -1,7 +1,7 @@
 # Codeforces_solutions
 
 <!-- cf-push:start -->
-**32 solved** · 800: 2 · 1300: 1 · unrated: 29
+**33 solved** · 800: 2 · 1200: 1 · 1300: 1 · unrated: 29
 
 | # | Problem | Rating | Tags | Solution |
 |---|---------|--------|------|----------|
@@ -37,4 +37,5 @@
 | 30 | [2301A. Deletion Game](https://codeforces.com/contest/2301/problem/A) | 800 | brute force, greedy, sortings | [cpp](800/2301A_Deletion_Game/solution.cpp) |
 | 31 | [2301B. Eating Contest](https://codeforces.com/contest/2301/problem/B) | 800 | games | [cpp](800/2301B_Eating_Contest/solution.cpp) |
 | 32 | [2301C. Learning Bitwise Operations](https://codeforces.com/contest/2301/problem/C) | 1300 | binary search, bitmasks, divide and conquer | [cpp](1300/2301C_Learning_Bitwise_Operations/solution.cpp) |
+| 33 | [2301D. Blackboards](https://codeforces.com/contest/2301/problem/D) | 1200 | brute force, math, sortings | [cpp](1200/2301D_Blackboards/solution.cpp) |
 <!-- cf-push:end -->
