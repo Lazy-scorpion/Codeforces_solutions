@@ -1,7 +1,7 @@
 # Codeforces_solutions
 
 <!-- cf-push:start -->
-**36 solved** · 800: 2 · 1200: 1 · 1300: 1 · 1600: 1 · 2200: 1 · 2400: 1 · unrated: 29
+**37 solved** · 800: 2 · 1200: 1 · 1300: 1 · 1600: 1 · 2200: 1 · 2400: 1 · unrated: 30
 
 | # | Problem | Rating | Tags | Solution |
 |---|---------|--------|------|----------|
@@ -41,4 +41,5 @@
 | 34 | [2301E. Mooclear War](https://codeforces.com/contest/2301/problem/E) | 1600 | graphs, shortest paths | [cpp](1600/2301E_Mooclear_War/solution.cpp) |
 | 35 | [2301F. Prefix Pandemonium](https://codeforces.com/contest/2301/problem/F) | 2200 | combinatorics, dp, math | [cpp](2200/2301F_Prefix_Pandemonium/solution.cpp) |
 | 36 | [2301G. GCD Sorting](https://codeforces.com/contest/2301/problem/G) | 2400 | constructive algorithms, data structures, graphs, greedy, math, number theory, sortings | [cpp](2400/2301G_GCD_Sorting/solution.cpp) |
+| 37 | [326175E. Interval Sweep](https://codeforces.com/group/MWSDmqGsZm/contest/326175/problem/E) | unrated |  | [cpp](unrated/326175E_Interval_Sweep/solution.cpp) |
 <!-- cf-push:end -->
