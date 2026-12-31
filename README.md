@@ -1,7 +1,7 @@
 # Codeforces_solutions
 
 <!-- cf-push:start -->
-**37 solved** · 800: 2 · 1200: 1 · 1300: 1 · 1600: 1 · 2200: 1 · 2400: 1 · unrated: 30
+**38 solved** · 800: 2 · 1200: 1 · 1300: 1 · 1600: 1 · 2200: 1 · 2400: 1 · unrated: 31
 
 | # | Problem | Rating | Tags | Solution |
 |---|---------|--------|------|----------|
@@ -42,4 +42,5 @@
 | 35 | [2301F. Prefix Pandemonium](https://codeforces.com/contest/2301/problem/F) | 2200 | combinatorics, dp, math | [cpp](2200/2301F_Prefix_Pandemonium/solution.cpp) |
 | 36 | [2301G. GCD Sorting](https://codeforces.com/contest/2301/problem/G) | 2400 | constructive algorithms, data structures, graphs, greedy, math, number theory, sortings | [cpp](2400/2301G_GCD_Sorting/solution.cpp) |
 | 37 | [326175E. Interval Sweep](https://codeforces.com/group/MWSDmqGsZm/contest/326175/problem/E) | unrated |  | [cpp](unrated/326175E_Interval_Sweep/solution.cpp) |
+| 38 | [326175F. Adding Bits](https://codeforces.com/group/MWSDmqGsZm/contest/326175/problem/F) | unrated |  | [cpp](unrated/326175F_Adding_Bits/solution.cpp) |
 <!-- cf-push:end -->
