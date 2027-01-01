@@ -1,7 +1,7 @@
 # Codeforces_solutions
 
 <!-- cf-push:start -->
-**41 solved** · 800: 2 · 1200: 1 · 1300: 1 · 1600: 1 · 2200: 1 · 2400: 1 · unrated: 34
+**42 solved** · 800: 2 · 1200: 1 · 1300: 1 · 1600: 1 · 2200: 1 · 2400: 1 · unrated: 35
 
 | # | Problem | Rating | Tags | Solution |
 |---|---------|--------|------|----------|
@@ -46,4 +46,5 @@
 | 39 | [326175G. Katryoshka](https://codeforces.com/group/MWSDmqGsZm/contest/326175/problem/G) | unrated |  | [cpp](unrated/326175G_Katryoshka/solution.cpp) |
 | 40 | [326175H. Data Type Guessing](https://codeforces.com/group/MWSDmqGsZm/contest/326175/problem/H) | unrated |  | [cpp](unrated/326175H_Data_Type_Guessing/solution.cpp) |
 | 41 | [326175I. Lucky Numbers](https://codeforces.com/group/MWSDmqGsZm/contest/326175/problem/I) | unrated |  | [cpp](unrated/326175I_Lucky_Numbers/solution.cpp) |
+| 42 | [219432A. 1 to N](https://codeforces.com/group/MWSDmqGsZm/contest/219432/problem/A) | unrated |  | [cpp](unrated/219432A_1_to_N/solution.cpp) |
 <!-- cf-push:end -->
