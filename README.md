@@ -1,7 +1,7 @@
 # Codeforces_solutions
 
 <!-- cf-push:start -->
-**39 solved** · 800: 2 · 1200: 1 · 1300: 1 · 1600: 1 · 2200: 1 · 2400: 1 · unrated: 32
+**40 solved** · 800: 2 · 1200: 1 · 1300: 1 · 1600: 1 · 2200: 1 · 2400: 1 · unrated: 33
 
 | # | Problem | Rating | Tags | Solution |
 |---|---------|--------|------|----------|
@@ -44,4 +44,5 @@
 | 37 | [326175E. Interval Sweep](https://codeforces.com/group/MWSDmqGsZm/contest/326175/problem/E) | unrated |  | [cpp](unrated/326175E_Interval_Sweep/solution.cpp) |
 | 38 | [326175F. Adding Bits](https://codeforces.com/group/MWSDmqGsZm/contest/326175/problem/F) | unrated |  | [cpp](unrated/326175F_Adding_Bits/solution.cpp) |
 | 39 | [326175G. Katryoshka](https://codeforces.com/group/MWSDmqGsZm/contest/326175/problem/G) | unrated |  | [cpp](unrated/326175G_Katryoshka/solution.cpp) |
+| 40 | [326175H. Data Type Guessing](https://codeforces.com/group/MWSDmqGsZm/contest/326175/problem/H) | unrated |  | [cpp](unrated/326175H_Data_Type_Guessing/solution.cpp) |
 <!-- cf-push:end -->
